@@ -14,7 +14,7 @@ This repo is **documentation, not a runnable app**. The bots themselves live ins
 | [`skills/docker-builder-expert/`](skills/docker-builder-expert/SKILL.md) | Skill: write, scan, run and clean up Docker safely, with approval gates. |
 | [`skills/eve-online-reference/`](skills/eve-online-reference/SKILL.md) | Skill: answer EVE Online questions from live data first, then current sources. |
 
-Related repos: [`grok-bot-backup-gate`](https://github.com/valero73/grok-bot-backup-gate) (snapshot-before-change pattern) and [`eve-grok-copilot`](https://github.com/valero73/eve-grok-copilot) (read-only screen viewer for the EVE co-pilot bot).
+Related repos: [`grok-bot-backup-gate`](https://github.com/valero73/grok-bot-backup-gate) (snapshot-before-change pattern), [`eve-grok-copilot`](https://github.com/valero73/eve-grok-copilot) (read-only screen viewer client for the EVE co-pilot bot), [`eve-frame-mcp`](https://github.com/valero73/eve-frame-mcp) (the read-only frame server itself) and [`mcp-toolbox`](https://github.com/valero73/mcp-toolbox) (running MCP servers locally for Grok). More at [github.com/valero73](https://github.com/valero73).
 
 ## The short version
 
